@@ -1,0 +1,48 @@
+<html>
+  <head>
+     <title> MADURAI </title>
+  </head>
+
+
+  <body>
+     <h1> Welcome to Madurai </h1>
+   
+  <h2> About My City </h2> <hr>
+   <p>
+      My birth place is <strong> Madurai </strong>.<br>
+      It is a beautiful city.
+   </p>
+   
+      <u><h3> Famous Places </h3></u>
+    <p>
+       <strong> Madurai </strong> is famous for its <em> Culture,Temples </em> and <em> traditional food</em>.
+    </p> 
+
+      <u><h3> Tourist Places </h3></u>
+         <ul>
+            <li>Alagar Kovil</li>
+            <li>Theppakulam</li>
+            <li>Gandhi Museum</li>
+         </ul>
+
+      <u><h3> Famous Foods </h3></u>
+         <ol>
+            <li>Parotta</li>
+            <li>Kari Dosa</li>
+            <li>Jigardhanda</li>
+         </ol>
+
+   <h2> <strong> CITY IMAGES </strong> </h2>
+
+<img src="madurai.jpg" alt="city view" width="500" height="700"><br><br><br>
+
+<u><h3> Useful Links </h3></u>
+
+<a href="https://www.google.com"> Visit Google </a><br>
+<a href="https://www.wikipedia.org"> Know more about cities</a>
+<hr>
+
+<h2> THANKYOU FOR VISITING </h2>
+
+</body>
+</html>
